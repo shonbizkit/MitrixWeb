@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV // Matrix Protocol</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+
+            <button class="toggle-btn" onclick="toggleMatrixMode()">Cambiar Protocolo</button>
+            <script src="script.js"></script>
+
+            <h1 class="glitch" data-text="NOMBRE APELLIDO">Luis Gramajo</h1>
+            <p class="subtitle">> Desarrollador de Software / Programador BackEnd</p>
+        </header>
+
+        <section class="section">
+            <h2>[01] Perfil_Profesional</h2>
+            <p>Especialista en desarrollo de aplicaciones de escritorio y sistemas de gestión. Experiencia en entornos Java, C# y SQL. Actualmente expandiendo fronteras hacia el desarrollo móvil y optimización de infraestructura.</p>
+        </section>
+
+        <section class="section">
+            <h2>[02] Habilidades_Técnicas</h2>
+            <ul class="skills-grid">
+                <li>Java / C# .NET</li>
+                <li>SpringBoot</li>
+                <li>SQL / SQLite</li>
+                <li>Git</li>
+                <li>Docker</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>[03] Proyectos_Recientes</h2>
+            <div class="project">
+                <h3>> Sistema Gestión Médica</h3>
+                <p>Desarrollo de CRUD completo con integración de base de datos para administración de turnos y pacientes.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>[04] Contacto</h2>
+            <p>EMAIL: <span class="highlight">shongramajo@gmail.com</span></p>
+            <p>UBICACIÓN: <span class="highlight">Simoca-Tucumán, Argentina</span></p>
+        </section>
+        
+        <footer>
+            <div class="comments-section">
+                <h3>> DEJAR MENSAJE EN EL BUFFER</h3>
+                <textarea id="user-comment" class="matrix-input" placeholder="Escribe aquí..."></textarea>
+                <button type="button" class="toggle-btn" onclick="sendComment()">ENVIAR DATOS</button>
+            </div>
+            <p class="blink">_ SISTEMA EN ESPERA</p>
+        </footer>
+    </div>
+</body>
+</html>

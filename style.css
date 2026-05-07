@@ -1,0 +1,168 @@
+/* Configuración General */
+body {
+    background-color: #000;
+    color: #00ff41;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Contenedor Principal */
+.container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 1px solid #003b00;
+    box-shadow: 0 0 20px rgba(0, 255, 65, 0.2);
+}
+
+/* Títulos con efecto */
+h1, h2, h3 {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+h2 {
+    border-bottom: 1px solid #008f11;
+    padding-bottom: 5px;
+    margin-top: 40px;
+    color: #008f11;
+}
+
+/* Efecto de parpadeo para el footer */
+.blink {
+    animation: blinker 1.5s linear infinite;
+    font-weight: bold;
+}
+
+@keyframes blinker {
+    50% { opacity: 0; }
+}
+
+/* Estilo de lista de habilidades */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    list-style: none;
+    padding: 0;
+}
+
+.skills-grid li::before {
+    content: "> ";
+}
+
+/* Resaltados */
+.highlight {
+    color: #d1ffdb;
+    text-shadow: 0 0 5px #00ff41;
+}
+
+/* Toque retro: línea de escaneo */
+body::before {
+    content: " ";
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), 
+                linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+    z-index: 2;
+    background-size: 100% 2px, 3px 100%;
+    pointer-events: none;
+}
+
+/*cambio de color*/
+
+/* Definición de variables al inicio */
+:root {
+    --primary-color: #00ff41;
+    --secondary-color: #008f11;
+    --highlight-color: #d1ffdb;
+    --shadow-color: rgba(0, 255, 65, 0.2);
+}
+
+/* Clase que cambia los colores a modo fuego */
+.fire-mode {
+    --primary-color: #ffaa00; /* Naranja fuego */
+    --secondary-color: #ff4500; /* Naranja rojizo */
+    --highlight-color: #ffe0ad;
+    --shadow-color: rgba(255, 69, 0, 0.3);
+}
+
+/* Actualiza tus selectores existentes para usar las variables */
+body {
+    background-color: #000;
+    color: var(--primary-color); /* Usar variable */
+    font-family: 'Courier New', Courier, monospace;
+    transition: color 0.5s ease; /* Suaviza el cambio */
+}
+
+h2 {
+    border-bottom: 1px solid var(--secondary-color);
+    color: var(--secondary-color);
+}
+
+.highlight {
+    color: var(--highlight-color);
+    text-shadow: 0 0 5px var(--primary-color);
+}
+
+.container {
+    border: 1px solid var(--secondary-color);
+    box-shadow: 0 0 20px var(--shadow-color);
+}
+
+/* Estilo para el botón de cambio */
+.toggle-btn {
+    background: transparent;
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+    padding: 10px 20px;
+    cursor: pointer;
+    font-family: 'Courier New', monospace;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    transition: all 0.3s;
+}
+
+.toggle-btn:hover {
+    background: var(--primary-color);
+    color: #000;
+}
+
+/* cuadro de dejar mensaje*/
+
+/* Estilo para el área de comentarios */
+.comments-section {
+    margin-top: 30px;
+    border-top: 1px dashed var(--secondary-color);
+    padding-top: 20px;
+}
+
+.matrix-input {
+    width: 97%;
+    height: 100px;
+    background-color: rgba(0, 0, 0, 0.8); /* Fondo oscuro semi-transparente */
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+    font-family: 'Courier New', Courier, monospace;
+    padding: 10px;
+    margin-bottom: 10px;
+    resize: none; /* Evita que el usuario deforme el diseño */
+    outline: none;
+    transition: box-shadow 0.3s ease;
+}
+
+.matrix-input:focus {
+    box-shadow: 0 0 10px var(--primary-color);
+}
+
+/* Ajuste para que el placeholder sea de un verde oscuro */
+.matrix-input::placeholder {
+    color: var(--secondary-color);
+    opacity: 0.6;
+}
