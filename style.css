@@ -166,3 +166,36 @@ h2 {
     color: var(--secondary-color);
     opacity: 0.6;
 }
+
+/* boton linkdin*/
+
+.access-links {
+    margin: 20px 0;
+    text-align: right; /* Lo alinea a la derecha como una terminal real */
+}
+
+.matrix-link {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 5px 10px;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.matrix-link:hover {
+    background-color: var(--primary-color);
+    color: #000; /* Texto negro sobre fondo brillante */
+    box-shadow: 0 0 15px var(--primary-color);
+}
+
+.bracket {
+    color: var(--secondary-color);
+    transition: color 0.3s ease;
+}
+
+/* Para que los corchetes también cambien en modo fuego */
+.fire-mode .bracket {
+    color: var(--secondary-color); /* Usará el naranja de la variable */
+}
